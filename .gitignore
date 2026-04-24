@@ -1,0 +1,5 @@
+.env
+/output/*
+/input/*
+/.vscode
+/__pycache__
